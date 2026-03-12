@@ -138,7 +138,7 @@ function Steps({formData,setFormData,setIsFinished}) {
         <Box sx={{ mt:5 }}>
           <Typography variant='h4'>Skills</Typography>
           <Stack direction="row" spacing={2} sx={{ padding: '20px',  }}>
-            <TextField error = {formData.skill == ""} helperText="* please fill the form" onChange={(e)=>setInputSkill(e.target.value)} value={inputSkill} id="outlined-basic" label="Add Skill" variant="outlined" />
+            <TextField onChange={(e)=>setInputSkill(e.target.value)} value={inputSkill} id="outlined-basic" label="Add Skill" variant="outlined" />
             <Button variant="contained" onClick={()=>skillAdd(inputSkill)} color="primary">ADD</Button>
           </Stack>
           <Stack direction="column" spacing={2} sx={{ padding: '20px' }}>
